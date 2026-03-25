@@ -1,0 +1,11 @@
+C:\Users\Hanse\OneDrive\Escritorio\PuntoVentaRD\PuntoVentaRD.Core\bin\Debug\net8.0\PuntoVentaRD.Core.deps.json
+C:\Users\Hanse\OneDrive\Escritorio\PuntoVentaRD\PuntoVentaRD.Core\bin\Debug\net8.0\PuntoVentaRD.Core.dll
+C:\Users\Hanse\OneDrive\Escritorio\PuntoVentaRD\PuntoVentaRD.Core\bin\Debug\net8.0\PuntoVentaRD.Core.pdb
+C:\Users\Hanse\OneDrive\Escritorio\PuntoVentaRD\PuntoVentaRD.Core\obj\Debug\net8.0\PuntoVentaRD.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Hanse\OneDrive\Escritorio\PuntoVentaRD\PuntoVentaRD.Core\obj\Debug\net8.0\PuntoVentaRD.Core.AssemblyInfoInputs.cache
+C:\Users\Hanse\OneDrive\Escritorio\PuntoVentaRD\PuntoVentaRD.Core\obj\Debug\net8.0\PuntoVentaRD.Core.AssemblyInfo.cs
+C:\Users\Hanse\OneDrive\Escritorio\PuntoVentaRD\PuntoVentaRD.Core\obj\Debug\net8.0\PuntoVentaRD.Core.csproj.CoreCompileInputs.cache
+C:\Users\Hanse\OneDrive\Escritorio\PuntoVentaRD\PuntoVentaRD.Core\obj\Debug\net8.0\PuntoVentaRD.Core.dll
+C:\Users\Hanse\OneDrive\Escritorio\PuntoVentaRD\PuntoVentaRD.Core\obj\Debug\net8.0\refint\PuntoVentaRD.Core.dll
+C:\Users\Hanse\OneDrive\Escritorio\PuntoVentaRD\PuntoVentaRD.Core\obj\Debug\net8.0\PuntoVentaRD.Core.pdb
+C:\Users\Hanse\OneDrive\Escritorio\PuntoVentaRD\PuntoVentaRD.Core\obj\Debug\net8.0\ref\PuntoVentaRD.Core.dll
