@@ -1,0 +1,35 @@
+name: CI Pipeline
+
+on: [push, pull_request]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Clonar repositorio
+        uses: actions/checkout@v3
+
+      - name: Configurar entorno
+        run: echo "Configurando entorno de compilación"
+
+      - name: Compilar proyecto
+        run: echo "Ejecutando compilación"
+
+      - name: Configurar .NET
+        uses: actions/setup-dotnet@v3
+        with:
+          dotnet-version: '8.0.x'
+
+      - name: Restaurar dependencias
+        run: |
+          dotnet restore PuntoVentaRD.Core/PuntoVentaRD.Core.csproj
+          dotnet restore PuntoVentaRD.Tests/PuntoVentaRD.Tests.csproj
+
+      - name: Compilar solución
+        run: |
+          dotnet build PuntoVentaRD.Core/PuntoVentaRD.Core.csproj --no-restore
+          dotnet build PuntoVentaRD.Tests/PuntoVentaRD.Tests.csproj --no-restore
+
+      - name: Ejecutar pruebas NUnit (TDD)
+        run: dotnet test PuntoVentaRD.Tests/PuntoVentaRD.Tests.csproj --no-build --verbosity normal
