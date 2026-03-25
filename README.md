@@ -1,7 +1,5 @@
 🛒 Punto de Venta RD
 
-Sistema de punto de venta para pequeños comerciantes dominicanos, desarrollado con la metodología Test Driven Development (TDD).
-
 # 📌 ¿Qué es Punto de Venta RD?
 
 **Punto de Venta RD** es una aplicación orientada a pequeños negocios como tiendas de barrio, quioscos y feriantes. Permite digitalizar operaciones básicas del día a día:
